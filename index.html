@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f0eb"><meta name="description" content="Sujal Bansal — Finance, company research and analytical projects.">
+<meta name="theme-color" content="#f5f0eb"><meta name="description" content="Sujal Bansal — aspiring fundamental analyst exploring financial analysis, company research, valuation and decision support.">
+<meta property="og:type" content="website"><meta property="og:title" content="Sujal Bansal — Finance & Research Portfolio"><meta property="og:description" content="Selected finance, company research and analytical projects by Sujal Bansal.">
+<meta name="color-scheme" content="light"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2374405c'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='43' fill='%23fffaf6'%3ES%3C/text%3E%3C/svg%3E">
 <title>Sujal Bansal — Finance & Research Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
@@ -922,12 +924,47 @@ footer{background:#292A26!important;color:#C9C5BC!important;border-color:rgba(21
 @media(prefers-reduced-motion:reduce){.portrait-stage,.portrait-backplate,.portrait-frame,.portrait-frame img{animation:none!important}}
 
 </style>
+
+<style id="final-quality-polish">
+:root{scrollbar-color:#b28b70 #f3ece7;scrollbar-width:thin}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body.modal-open{overflow:hidden}
+.skip-link{position:fixed;z-index:2000;top:10px;left:10px;padding:12px 16px;background:#74465c;color:#fffaf6;font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;transform:translateY(-150%);transition:transform .2s}
+.skip-link:focus{transform:translateY(0)}
+#progress{z-index:1100;transition:width .08s linear}
+.navlinks a{position:relative}
+.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:#b28b70;transition:right .28s ease}
+.navlinks a:hover:after,.navlinks a.active:after{right:0}
+.project-card{will-change:transform;backface-visibility:hidden}
+.project-card[hidden]{display:none!important}
+.project-open:focus-visible,.filter:focus-visible,.btn:focus-visible,.navlinks a:focus-visible,.menu-btn:focus-visible,.modal-close:focus-visible{outline:2px solid #b28b70;outline-offset:4px}
+.modal-note{font:10px var(--mono);color:#776a65}
+.modal-box{overscroll-behavior:contain}
+.back-to-top{position:fixed;right:25px;bottom:25px;z-index:90;width:46px;height:46px;border:1px solid rgba(116,70,92,.3);background:#74465c;color:#fffaf6;font:20px var(--serif);box-shadow:0 8px 25px rgba(48,39,43,.15);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,visibility .25s,transform .25s,background .25s}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.back-to-top:hover{background:#5f354b;transform:translateY(-4px)}
+.ticker-track{will-change:transform}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.project-card .project-open{flex:0 0 auto}
+@media(max-width:680px){
+ .navlinks{box-shadow:0 18px 32px rgba(48,39,43,.09);gap:18px}
+ .navlinks a{padding:3px 0}
+ .back-to-top{right:15px;bottom:15px;width:42px;height:42px}
+ .modal-box{max-height:88dvh}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ .reveal{opacity:1!important;transform:none!important}
+}
+</style>
+
 </head>
 <body>
-<div id="progress"></div><div id="intro"><div class="intro-inner"><div class="intro-mark">SB.</div><div class="intro-line"></div><div class="intro-caption">A portfolio in progress</div></div></div>
+<a class="skip-link" href="#main-content">Skip to content</a><div id="progress" role="progressbar" aria-label="Page reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div><div id="intro"><div class="intro-inner"><div class="intro-mark">SB.</div><div class="intro-line"></div><div class="intro-caption">Finance · Research · Analysis</div></div></div>
 <canvas id="ambient"></canvas><div class="grain"></div>
-<header id="header"><div class="wrap nav"><a class="brand" href="#home"><span class="brand-icon">S</span><span>Sujal Bansal</span></a><button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button><nav class="navlinks" id="navlinks"><a href="#about">Profile</a><a href="#projects">Selected Work</a><a href="#journey">Journey</a><a href="#capabilities">Capabilities</a><a href="#recognition">Recognition</a><a class="nav-cta" href="#contact">Let's connect ↗</a></nav></div></header>
-<main>
+<header id="header"><div class="wrap nav"><a class="brand" href="#home"><span class="brand-icon">S</span><span>Sujal Bansal</span></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-controls="navlinks" aria-expanded="false">☰</button><nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#about">Profile</a><a href="#recognition">Recognition</a><a href="#projects">Selected Work</a><a href="#journey">Journey</a><a href="#capabilities">Capabilities</a><a class="nav-cta" href="#contact">Let's connect ↗</a></nav></div></header>
+<main id="main-content">
 <section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow reveal">Finance · Research · Curiosity</div><h1 class="reveal delay1"><span class="hero-name">Sujal</span><span class="hero-name"><em>Bansal.</em></span></h1><div class="hero-designation reveal delay2">Aspiring Fundamental Analyst</div><p class="hero-sub reveal delay2">I explore how businesses create value — through financial statements, industry research and structured analysis. Turning classroom concepts into practical work, one question at a time.</p><div class="role-line reveal delay2">PGDM FINANCIAL MANAGEMENT <span> / </span> FIIB, NEW DELHI</div><div class="hero-actions reveal delay3"><a class="btn btn-primary" href="#projects">Explore my work <span class="arrow">↗</span></a></div></div><div class="hero-art reveal delay2"><div class="portrait-stage">
   <div class="portrait-backplate"></div>
   <div class="portrait-frame">
@@ -982,7 +1019,8 @@ footer{background:#292A26!important;color:#C9C5BC!important;border-color:rgba(21
 
 <section class="contact" id="contact"><div class="contact-orbit"></div><div class="wrap"><div class="section-head reveal"><div class="eyebrow">06 / GET IN TOUCH</div><h2>Let's make<br><em>good work happen.</em></h2><p>Interested in finance, company research, analytical projects or thoughtful collaboration? I'd be glad to connect.</p><div class="contact-actions"><a class="btn btn-primary" href="https://www.linkedin.com/in/sujal-bansal-544842328/" target="_blank" rel="noreferrer"><span>Connect on LinkedIn</span><span class="arrow" aria-hidden="true">↗</span></a><a class="btn btn-outline" href="mailto:sujalbansal0077@gamil.com"><span class="email-label">Email me</span><span class="arrow" aria-hidden="true">↗</span></a></div></div></div></section>
 </main><footer><div class="wrap footer-inner"><span>© <span id="year"></span> Sujal Bansal · Crafted with intention</span><div class="footer-links"><a href="#home">Back to top ↑</a><a href="mailto:sujalbansal0077@gamil.com">sujalbansal0077@gamil.com ↗</a></div></div></footer>
-<div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-kicker" id="modalKicker">Project details</div><h3 id="modalTitle">Project title</h3><p id="modalDesc"></p><h4>Focus & approach</h4><p id="modalApproach"></p><div class="modal-links" id="modalLinks"></div></div></div>
+<div id="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle" tabindex="-1"><div class="modal-box"><button class="modal-close" id="modalClose" type="button" aria-label="Close project details">×</button><div class="modal-kicker" id="modalKicker">Project details</div><h3 id="modalTitle">Project title</h3><p id="modalDesc"></p><h4>Focus & approach</h4><p id="modalApproach"></p><div class="modal-links" id="modalLinks"></div></div></div>
+<button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
 <script>
 const projects={
  suzlon:{kicker:'01 / Company analysis · Five-year study',title:'Suzlon Energy',desc:'A five-year financial analysis of Suzlon Energy, built to understand the company through its reported financial performance and position over time.',approach:'The project examines financial statements, key ratios and multi-year movement, then connects the numbers to the company and renewable-energy industry context. The work is supported by a dedicated dashboard for exploring the analysis.',links:[['GitHub project','https://github.com/sujalbansal0077-hub/Suzlon_Energy_5-Year_Financial_Analysis'],['Live FINPULSE dashboard','https://suzlon-finpulse-dashboard.streamlit.app/']]},
@@ -994,23 +1032,181 @@ const projects={
  debt:{kicker:'07 / Financial markets research',title:'Indian corporate debt market · FY 2021–22 to FY 2025–26',desc:'A research assignment examining the performance and development of the Indian corporate debt market over the stated period.',approach:'The research uses regulatory and central-bank publications, including SEBI and RBI material, to organise market evidence and understand the development of the corporate debt ecosystem.',links:[]},
  mall:{kicker:'08 / Consumer experience · Field project',title:'Retail & customer journey studies',desc:'Experiential field projects involving mall observation and cinema customer-journey mapping.',approach:'The work focuses on observing the customer journey, identifying touchpoints and translating field observations into structured consumer and service insights.',links:[]}
 };
-// Intro transition
-window.addEventListener('load',()=>setTimeout(()=>document.getElementById('intro').classList.add('done'),700));
-document.getElementById('year').textContent=new Date().getFullYear();
-// Scroll effects
-const header=document.getElementById('header'),progress=document.getElementById('progress');function onScroll(){let y=window.scrollY,max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?y/max*100:0)+'%';header.classList.toggle('scrolled',y>25)}window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-// Mobile navigation
-const menuBtn=document.getElementById('menuBtn'),navlinks=document.getElementById('navlinks');menuBtn.addEventListener('click',()=>navlinks.classList.toggle('open'));navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));
-// Active nav item
-const sections=[...document.querySelectorAll('main section[id]')],navAs=[...document.querySelectorAll('.navlinks a')];const navObs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){navAs.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(s=>navObs.observe(s));
-// Project filters
-const filters=document.querySelectorAll('.filter'),cards=document.querySelectorAll('.project-card');filters.forEach(f=>f.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));f.classList.add('active');const val=f.dataset.filter;cards.forEach(c=>{const show=val==='all'||c.dataset.category.split(' ').includes(val);c.classList.toggle('hidden',!show)})}));
-// Project detail modal
-const modal=document.getElementById('modal');function openProject(key){const p=projects[key];if(!p)return;document.getElementById('modalKicker').textContent=p.kicker;document.getElementById('modalTitle').textContent=p.title;document.getElementById('modalDesc').textContent=p.desc;document.getElementById('modalApproach').textContent=p.approach;const links=document.getElementById('modalLinks');links.innerHTML='';p.links.forEach((l,i)=>{const a=document.createElement('a');a.href=l[1];a.target='_blank';a.rel='noreferrer';a.textContent=l[0]+' ↗';if(i>0)a.className='secondary';links.appendChild(a)});if(!p.links.length){const s=document.createElement('span');s.textContent='Project details available on request';s.style.cssText='font:10px var(--mono);color:#786d64';links.appendChild(s)}modal.classList.add('open');document.body.style.overflow='hidden';document.getElementById('modalClose').focus()}function closeModal(){modal.classList.remove('open');document.body.style.overflow=''}cards.forEach(c=>c.querySelector('.project-open').addEventListener('click',()=>openProject(c.dataset.project)));document.getElementById('modalClose').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-// Atmospheric particles: restrained copper / wine palette
-const canvas=document.getElementById('ambient'),ctx=canvas.getContext('2d');let w,h,pts=[];function resize(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';pts=Array.from({length:Math.min(58,Math.floor(innerWidth/22))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.16*devicePixelRatio,vy:(Math.random()-.5)*.16*devicePixelRatio,r:(Math.random()*1.5+.4)*devicePixelRatio}))}function animate(){ctx.clearRect(0,0,w,h);for(let i=0;i<pts.length;i++){let p=pts[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(193,123,81,.45)';ctx.fill();for(let j=i+1;j<pts.length;j++){let q=pts[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.hypot(dx,dy);if(d<130*devicePixelRatio){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle=`rgba(142,38,59,${.11*(1-d/(130*devicePixelRatio))})`;ctx.lineWidth=devicePixelRatio;ctx.stroke()}}}requestAnimationFrame(animate)}window.addEventListener('resize',resize);resize();animate();
-// Gentle pointer tilt for project cards (desktop only)
-if(matchMedia('(pointer:fine)').matches){cards.forEach(card=>{card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateY(${x*3}deg) rotateX(${-y*3}deg) translateY(-4px)`});card.addEventListener('mouseleave',()=>card.style.transform='')})}
+// Portfolio interaction engine — accessible, responsive and performance-aware.
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (selector, root=document) => root.querySelector(selector);
+const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
+
+// Intro: always dismiss, including when the page is opened from a local file.
+const intro = $('#intro');
+const dismissIntro = () => { if (intro) intro.classList.add('done'); };
+if (document.readyState === 'complete') setTimeout(dismissIntro, prefersReducedMotion ? 0 : 450);
+else window.addEventListener('load', () => setTimeout(dismissIntro, prefersReducedMotion ? 0 : 450), {once:true});
+setTimeout(dismissIntro, 2400); // fail-safe for slow image/font loading
+
+const year = $('#year');
+if (year) year.textContent = new Date().getFullYear();
+
+// Reading progress and sticky-header state, updated once per animation frame.
+const header = $('#header'), progress = $('#progress'), backToTop = $('#backToTop');
+let scrollQueued = false;
+function updateScrollUI(){
+  const y = window.scrollY || document.documentElement.scrollTop;
+  const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  const pct = Math.min(100, Math.max(0, y / max * 100));
+  if (progress){ progress.style.width = pct + '%'; progress.setAttribute('aria-valuenow', String(Math.round(pct))); }
+  if (header) header.classList.toggle('scrolled', y > 24);
+  if (backToTop) backToTop.classList.toggle('visible', y > 650);
+  scrollQueued = false;
+}
+window.addEventListener('scroll', () => { if (!scrollQueued){ scrollQueued = true; requestAnimationFrame(updateScrollUI); } }, {passive:true});
+window.addEventListener('resize', updateScrollUI, {passive:true});
+updateScrollUI();
+if (backToTop) backToTop.addEventListener('click', () => window.scrollTo({top:0,behavior:prefersReducedMotion?'auto':'smooth'}));
+
+// Scroll reveals with a graceful fallback if IntersectionObserver is unavailable.
+const revealItems = $$('.reveal');
+if ('IntersectionObserver' in window && !prefersReducedMotion){
+  const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting){ entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+  }), {threshold:0.12, rootMargin:'0px 0px -30px 0px'});
+  revealItems.forEach(el => revealObserver.observe(el));
+} else revealItems.forEach(el => el.classList.add('visible'));
+
+// Mobile menu: announce state, close on navigation/outside click/Escape.
+const menuBtn = $('#menuBtn'), navlinks = $('#navlinks');
+function setMenu(open){
+  if (!menuBtn || !navlinks) return;
+  navlinks.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  menuBtn.textContent = open ? '×' : '☰';
+}
+if (menuBtn && navlinks){
+  menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  $$('a', navlinks).forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('click', e => { if (!navlinks.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false); });
+}
+
+// Active section navigation.
+const pageSections = $$('main section[id]'), navAnchors = navlinks ? $$('a[href^="#"]', navlinks) : [];
+if ('IntersectionObserver' in window && pageSections.length){
+  const navObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+  }), {rootMargin:'-35% 0px -55% 0px'});
+  pageSections.forEach(section => navObserver.observe(section));
+}
+
+// Project filters — preserve layout and expose the selected filter to assistive tech.
+const filters = $$('.filter'), cards = $$('.project-card');
+filters.forEach(filter => filter.addEventListener('click', () => {
+  const selected = filter.dataset.filter;
+  filters.forEach(item => { const active = item === filter; item.classList.toggle('active', active); item.setAttribute('aria-pressed', String(active)); });
+  cards.forEach(card => {
+    const categories = (card.dataset.category || '').split(/\s+/);
+    const show = selected === 'all' || categories.includes(selected);
+    card.hidden = !show;
+  });
+}));
+
+// Project modal: keyboard focus management, Escape close and focus restoration.
+const modal = $('#modal'), modalClose = $('#modalClose'), modalLinks = $('#modalLinks');
+let lastFocused = null;
+function openProject(key, trigger){
+  const project = projects[key];
+  if (!project || !modal) return;
+  lastFocused = trigger || document.activeElement;
+  $('#modalKicker').textContent = project.kicker;
+  $('#modalTitle').textContent = project.title;
+  $('#modalDesc').textContent = project.desc;
+  $('#modalApproach').textContent = project.approach;
+  modalLinks.replaceChildren();
+  project.links.forEach((link, index) => {
+    const a = document.createElement('a');
+    a.href = link[1]; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.textContent = link[0] + ' ↗';
+    if (index > 0) a.className = 'secondary';
+    modalLinks.appendChild(a);
+  });
+  if (!project.links.length){
+    const note = document.createElement('span');
+    note.className = 'modal-note'; note.textContent = 'Project details available on request.';
+    modalLinks.appendChild(note);
+  }
+  modal.classList.add('open'); modal.setAttribute('aria-hidden','false');
+  document.body.classList.add('modal-open');
+  if (modalClose) modalClose.focus();
+}
+function closeModal(){
+  if (!modal || !modal.classList.contains('open')) return;
+  modal.classList.remove('open'); modal.setAttribute('aria-hidden','true');
+  document.body.classList.remove('modal-open');
+  if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+}
+cards.forEach(card => {
+  const trigger = $('.project-open', card);
+  if (trigger) trigger.addEventListener('click', () => openProject(card.dataset.project, trigger));
+});
+if (modalClose) modalClose.addEventListener('click', closeModal);
+if (modal) {
+  modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+  modal.addEventListener('keydown', e => {
+    if (e.key !== 'Tab') return;
+    const focusable = $$('a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])', modal);
+    if (!focusable.length) return;
+    const first = focusable[0], last = focusable[focusable.length-1];
+    if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  });
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape'){ closeModal(); setMenu(false); } });
+
+// Atmospheric canvas. Pauses for reduced-motion preferences and hidden tabs.
+const canvas = $('#ambient');
+if (canvas && !prefersReducedMotion){
+  const ctx = canvas.getContext && canvas.getContext('2d');
+  if (ctx){
+    let width=0, height=0, points=[], raf=0, running=false;
+    const dpr = () => Math.min(window.devicePixelRatio || 1, 1.5);
+    function resizeCanvas(){
+      const ratio=dpr(); width=canvas.width=Math.floor(innerWidth*ratio); height=canvas.height=Math.floor(innerHeight*ratio);
+      canvas.style.width=innerWidth+'px'; canvas.style.height=innerHeight+'px';
+      const count=Math.min(42,Math.max(14,Math.floor(innerWidth/34)));
+      points=Array.from({length:count},()=>({x:Math.random()*width,y:Math.random()*height,vx:(Math.random()-.5)*.12*ratio,vy:(Math.random()-.5)*.12*ratio,r:(Math.random()*1.2+.45)*ratio}));
+    }
+    function draw(){
+      if (!running) return;
+      ctx.clearRect(0,0,width,height);
+      const ratio=dpr(), reach=112*ratio;
+      for(let i=0;i<points.length;i++){
+        const p=points[i]; p.x+=p.vx; p.y+=p.vy;
+        if(p.x<0||p.x>width)p.vx*=-1; if(p.y<0||p.y>height)p.vy*=-1;
+        ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(167,123,94,.35)';ctx.fill();
+        for(let j=i+1;j<points.length;j++){
+          const q=points[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.hypot(dx,dy);
+          if(d<reach){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle=`rgba(116,70,92,${.075*(1-d/reach)})`;ctx.lineWidth=ratio;ctx.stroke();}
+        }
+      }
+      raf=requestAnimationFrame(draw);
+    }
+    function start(){if(!running && !document.hidden){running=true;raf=requestAnimationFrame(draw);}}
+    function stop(){running=false;if(raf)cancelAnimationFrame(raf);}
+    resizeCanvas(); start();
+    window.addEventListener('resize',resizeCanvas,{passive:true});
+    document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+  }
+}
+
+// Subtle project-card tilt on pointer devices only; disabled on touch and reduced-motion.
+if (!prefersReducedMotion && matchMedia('(pointer:fine)').matches){
+  cards.forEach(card => {
+    card.addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse') return;
+      const rect=card.getBoundingClientRect(), x=(e.clientX-rect.left)/rect.width-.5, y=(e.clientY-rect.top)/rect.height-.5;
+      card.style.transform=`perspective(1000px) rotateY(${x*2.2}deg) rotateX(${-y*2.2}deg) translateY(-3px)`;
+    });
+    card.addEventListener('pointerleave',()=>{card.style.transform='';});
+  });
+}
 </script>
 </body></html>
