@@ -1,22 +1,31 @@
-Sujal Bansal — Finance & Research Portfolio
-A responsive, single-page portfolio built with HTML, CSS and vanilla JavaScript. No build tools or dependencies are required.
-Design direction
-An editorial-luxury art direction using warm paper, near-black ink, oxblood, and copper. There is no blue or green palette. Motion is deliberately layered: intro transition, orbit animation, ambient canvas particles, marquee, scroll reveals, project-card tilt, modal transitions, and animated data-inspired visuals.
-Files
-- index.html — complete website source (HTML, CSS and JavaScript in one file).
-- README.md — setup and editing notes.
-Publish on GitHub Pages
-1. Download and extract the ZIP.
-2. Open your repository: sujalbansal0077-hub/Sujal-portfolio.
-3. Upload/replace index.html and README.md in the repository root.
-4. Commit the changes.
-5. In GitHub, confirm Pages is configured to deploy from the repository's main branch and root folder.
-Personalise before publishing
-- The primary contact button currently opens your LinkedIn profile. Add a professional email address if you want an email CTA.
-- Add links to the Polycab, Starbucks, Gold Futures, CO-LEND360 and debt-market deliverables when you have public URLs. The page currently links to the existing Suzlon and FMCG repositories and the FINPULSE dashboard.
-- Add a downloadable CV link once the final CV is ready.
-- Verify all project descriptions and academic details before making the site public.
-Editing
-All content is in index.html. Search for the visible text to edit sections. Project modal content and links are in the JavaScript projects object near the bottom of the file. Colour tokens are at the top of the CSS in :root.
+# Sujal Bansal — Professional Finance E-Portfolio
 
-The page uses Google Fonts (DM Sans, DM Mono, Playfair Display); it falls back to system fonts if Google Fonts are unavailable. The site itself requires no external JavaScript libraries.
+[Open live e-portfolio](https://sujalbansal0077-hub.github.io/Sujal-portfolio/)
+
+## Objective
+Present my finance-focused academic work, selected projects, skills and professional development in a single accessible website.
+
+## Context
+Professional e-portfolio prepared as part of the AI and the Future of Work course at FIIB, New Delhi.
+
+## My role
+I defined the professional content, reviewed project presentation and made design and content decisions to align the portfolio with my finance career interests.
+
+## Approach and tools
+Responsive single-page website using HTML, CSS and JavaScript, published through GitHub Pages.
+
+## Key output
+An online portfolio that brings together professional information and selected academic projects, including financial statement analysis, peer benchmarking and interactive financial dashboards.
+
+## Key learning
+A professional portfolio should make projects easy to discover while clearly distinguishing project evidence, individual contributions and academic learning.
+
+## Project files
+- `index.html` — website source containing the HTML, CSS and JavaScript.
+- `README.md` — project overview and usage information.
+
+## Run locally
+Open `index.html` in a web browser. No build process is required.
+
+## Skills demonstrated
+Professional communication, digital portfolio development, financial project presentation and GitHub Pages publishing.
